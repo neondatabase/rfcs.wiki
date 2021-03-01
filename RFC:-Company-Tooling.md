@@ -28,13 +28,13 @@ Heikki:
 - Wiki: I find Notion a bit confusing. It has rich features for building your own application, but for sharing and commenting on simple documentation or commenting on proposals, I don't like it. I would prefer to move everything to github. Either into github wikis, or just text files in a git repository. Public or private, depending on the content.
 
 Konstantin:
--
+- ?
 
 Arun:
--
+- ?
 
 Anastasia:
--
+- ?
 
 Stas:
--
+- ?
